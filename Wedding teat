@@ -1,0 +1,32 @@
+export default function Home() {
+  return (
+    <div className="min-h-screen flex flex-col items-center justify-center bg-pink-50 text-gray-900">
+      <header className="text-center mb-10">
+        <h1 className="text-5xl font-bold mb-4 text-pink-600">Our Wedding Day</h1>
+        <p className="text-lg text-gray-700">Join us as we celebrate love, family, and forever.</p>
+      </header>
+      <main className="max-w-3xl text-center space-y-10">
+        <section>
+          <h2 className="text-2xl font-semibold mb-2 text-pink-500">Bride & Groom</h2>
+          <p className="text-gray-700">We are so excited to share this special day with you. Your presence means the world to us.</p>
+        </section>
+        <section>
+          <h2 className="text-2xl font-semibold mb-2 text-pink-500">Event Details</h2>
+          <p className="text-gray-700">📍 Kobe, Japan</p>
+          <p className="text-gray-700">📅 November 22, 2025</p>
+          <p className="text-gray-700">⏰ Ceremony starts at 2:00 PM</p>
+        </section>
+        <section>
+          <h2 className="text-2xl font-semibold mb-2 text-pink-500">RSVP</h2>
+          <p className="mb-4 text-gray-700">Please let us know if you will be joining us on our special day.</p>
+          <button className="px-6 py-3 bg-pink-500 text-white rounded-2xl shadow hover:bg-pink-600 transition">
+            RSVP Now
+          </button>
+        </section>
+      </main>
+      <footer className="mt-12 text-gray-500">
+        <p>With love, Bride & Groom</p>
+      </footer>
+    </div>
+  );
+}
